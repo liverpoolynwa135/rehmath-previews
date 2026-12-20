@@ -1,0 +1,8 @@
+{
+  "name": "rehmath-previews",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./sites",
+    "not_found_handling": "404-page"
+  }
+}
