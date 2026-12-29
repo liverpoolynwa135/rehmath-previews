@@ -1,5 +1,592 @@
 <!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow"><title>Website previews by Rehmath</title>
-<style>body{font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;color:#1b1b1b;line-height:1.6}h1{font-size:1.6rem}a{color:#0f2a44}</style></head>
-<body><h1>Website previews by Rehmath</h1><p>I build websites for local businesses. Each business I work with gets its own private preview link.</p><p>Get in touch: <a href="mailto:rehmathbhullar@gmail.com">rehmathbhullar@gmail.com</a></p></body></html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marlpit Ceramics | Pottery classes and handmade tableware in Frome</title>
+<meta name="claude:search" content="An example website for a fictional pottery studio, with a cobalt-blue vase hero, class prices, a firing timeline, a sideways gallery of glazed pots and an enquiry helper. It shows the standard of a premium agency-built small business site with original 3D-rendered photography.">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Wheel-throwing classes, studio membership and handmade tableware from a working pottery in Frome, Somerset. An example website by Build a Website.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://marlpit.example/">
+<meta name="theme-color" content="#EEF0EC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marlpit Ceramics, Frome">
+<meta property="og:description" content="Wheel-throwing classes, studio membership and handmade tableware from a working pottery in Frome.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" imagesrcset="img/hero-480.webp 480w, img/hero-720.webp 720w" imagesizes="100vw" fetchpriority="high" media="(max-width: 767px)">
+<link rel="preload" as="image" imagesrcset="img/hero-960.webp 960w, img/hero-1200.webp 1200w" imagesizes="54vw" fetchpriority="high" media="(min-width: 768px)">
+<style>
+@font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:380 600;font-stretch:75% 125%;font-display:swap}
+@font-face{font-family:"Archivo Fallback";src:local("Arial");size-adjust:104%;ascent-override:88%;descent-override:21%;line-gap-override:0%}
+:root{
+  --slip:#EEF0EC;--cobalt:#1D2F7A;--deep:#121D4E;--celadon:#B8CBBE;--bisque:#D8CFC4;--iron:#9A4A26;
+  --stage:#D8D7D4;
+  --sans:"Archivo","Archivo Fallback",Arial,sans-serif;
+  --gut:clamp(1.25rem,4vw,4rem);
+  --max:90rem;
+  --s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2.5rem;--s5:4rem;--s6:clamp(5rem,10vw,9rem);--s7:clamp(7rem,16vw,14rem);
+  --ease:cubic-bezier(.2,.7,.1,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--slip);color:var(--cobalt);font:400 1.0625rem/1.6 var(--sans);font-stretch:100%;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--iron);outline-offset:3px;border-radius:2px}
+.skip{position:absolute;left:var(--gut);top:-4rem;background:var(--cobalt);color:var(--slip);padding:.6rem 1rem;z-index:100;text-decoration:none}
+.skip:focus{top:.75rem}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
+h1,h2,h3{margin:0;font-weight:500;line-height:.95;letter-spacing:-.02em;color:var(--deep);text-wrap:balance}
+p{text-wrap:pretty}
+.display{font-stretch:125%;font-weight:400;letter-spacing:-.035em}
+p{margin:0 0 1em;max-width:62ch}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* example banner */
+.demo{background:var(--cobalt);color:var(--slip);font-size:.8125rem;line-height:1.4;padding:.55rem var(--gut);display:flex;gap:1rem;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.demo a{color:var(--slip);font-weight:600;display:inline-block;padding:.3rem 0}
+main:focus{outline:none}
+
+/* masthead: wordmark only; nav slides in after the hero */
+.mast{position:absolute;z-index:5;left:0;right:0;padding:1.4rem var(--gut)}
+.mark{display:inline-flex;align-items:center;gap:.6rem;text-decoration:none;font-stretch:125%;font-weight:600;font-size:1.15rem;letter-spacing:-.01em;color:var(--deep)}
+.mark svg{width:1.9rem;height:1.9rem}
+.nav{position:fixed;inset:0 0 auto 0;z-index:20;background:rgba(238,240,236,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(29,47,122,.14);transform:translateY(-101%);transition:transform .45s var(--ease)}
+.nav.on,.nav:focus-within{transform:none}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;height:4rem}
+.nav ul{display:flex;gap:clamp(1rem,2.4vw,2.2rem);list-style:none;margin:0;padding:0;font-size:.95rem}
+.nav ul a{text-decoration:none;padding:.4rem 0;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .35s var(--ease)}
+.nav ul a:hover,.nav ul a[aria-current="true"]{background-size:100% 1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.1rem;padding:.85rem 1.6rem;border-radius:999px;background:var(--cobalt);color:var(--slip);font:600 1rem/1 var(--sans);font-stretch:112%;text-decoration:none;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:color .3s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--deep);border-radius:inherit;transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease);z-index:-1}
+.btn:hover::before{transform:scaleX(1)}
+.btn:active{background:var(--iron)}
+.btn.small{min-height:2.6rem;padding:.6rem 1.15rem;font-size:.9rem}
+.btn.ghost{background:transparent;color:var(--cobalt);box-shadow:inset 0 0 0 1.5px currentColor}
+.btn.ghost::before{background:var(--cobalt)}
+.btn.ghost:hover{color:var(--slip)}
+.btn.light{background:var(--slip);color:var(--deep)}
+.btn.light::before{background:#fff}
+.navtoggle{display:none}
+@media (max-width:860px){
+  .nav ul{display:none}
+  .nav.open ul{display:flex;position:absolute;top:4rem;left:0;right:0;flex-direction:column;gap:0;background:var(--slip);border-bottom:1px solid rgba(29,47,122,.14);padding:.5rem var(--gut) 1.25rem}
+  .nav.open ul a{display:block;padding:.8rem 0;font-size:1.15rem}
+  .navtoggle{display:inline-flex;align-items:center;gap:.5rem;background:none;border:1.5px solid currentColor;color:var(--cobalt);border-radius:999px;padding:.5rem .95rem;font:600 .9rem var(--sans);cursor:pointer;min-height:2.6rem}
+  .nav .btn.small{display:none}
+}
+
+/* HERO */
+.hero{position:relative;background:var(--stage);min-height:clamp(40rem,calc(100svh - 2.4rem),60rem);overflow:hidden;display:flex;flex-direction:column}
+.hero .wrap{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;padding-top:6rem;padding-bottom:4rem}
+.hero h1{position:relative;font-size:clamp(3.4rem,10.2vw,11rem);line-height:.86;font-stretch:125%;font-weight:420;letter-spacing:-.045em;color:var(--deep)}
+.hero h1 span{display:block}
+.hero h1 span+span{padding-left:.55em}
+@media (prefers-reduced-motion:no-preference){
+  .hero h1{animation:open 1.5s var(--ease) both}
+  @keyframes open{from{font-stretch:75%;letter-spacing:-.06em}to{font-stretch:125%;letter-spacing:-.045em}}
+}
+.hero .lede{position:relative;font-size:clamp(1.1rem,1.4vw,1.3rem);line-height:1.45;max-width:27ch;margin:clamp(1.75rem,3vw,2.75rem) 0 1.75rem clamp(0rem,4.6vw,5.6rem)}
+.hero .cta{position:relative;margin:0 0 0 clamp(0rem,4.6vw,5.6rem)}
+.stage{position:absolute;right:0;top:0;bottom:0;width:min(54vw,62rem);z-index:1;pointer-events:none}
+.stage picture,.stage video{position:absolute;inset:0;width:100%;height:100%}
+
+.stage img,.stage video{width:100%;height:100%;object-fit:cover;object-position:50% 52%}
+.stage video{opacity:0;transition:opacity 1s}
+.stage video.live{opacity:1}
+.filmctl{position:absolute;z-index:3;right:var(--gut);bottom:clamp(1.5rem,4vw,3rem);display:none;align-items:center;gap:.45rem;background:rgba(238,240,236,.8);color:var(--deep);border:1px solid rgba(29,47,122,.25);border-radius:999px;padding:.5rem .9rem;font:600 .8125rem var(--sans);cursor:pointer;min-height:2.4rem}
+.filmctl.show{display:inline-flex}
+.filmctl svg{width:.8rem;height:.8rem}
+@media (max-width:767px){
+  .hero{min-height:auto}
+  .hero .wrap{padding-top:5.25rem;padding-bottom:0}
+  .hero h1{font-size:clamp(3.2rem,16.5vw,5.6rem)}
+  .hero .lede,.hero .cta{margin-left:0}
+  .hero .lede{margin-top:1.25rem;margin-bottom:1.5rem}
+  .stage{position:relative;width:100%;height:auto;aspect-ratio:4/5;margin-top:-1.5rem;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 16%);mask-image:linear-gradient(180deg,transparent 0,#000 16%);order:2}
+}
+
+/* INTRO */
+.intro{position:relative;padding-top:var(--s6)}
+.intro .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:0 var(--s3);align-items:start}
+.intro .say{grid-column:2/8;font-size:clamp(1.75rem,3.4vw,3.3rem);line-height:1.08;letter-spacing:-.025em;font-weight:380;font-stretch:108%;color:var(--deep)}
+.intro .say p{max-width:17ch}
+.intro .say p+p{font-size:1.125rem;line-height:1.6;letter-spacing:0;font-weight:400;font-stretch:100%;color:var(--cobalt);max-width:44ch;margin-top:2rem}
+.intro figure{grid-column:8/-1;margin:8rem calc(var(--gut)*-1) -9rem 0;position:relative;z-index:2}
+.intro figure img{width:100%;aspect-ratio:16/11;object-fit:cover}
+figcaption{font-size:.8125rem;line-height:1.4;margin-top:.6rem;color:var(--cobalt);opacity:.85}
+@media (max-width:860px){
+  .intro .say{grid-column:1/-1}
+  .intro figure{grid-column:1/-1;margin:2.5rem calc(var(--gut)*-1) 0}
+  .intro figure figcaption{padding-inline:var(--gut)}
+}
+
+/* CLASSES: sticky image + editorial rows */
+.classes{background:var(--celadon);padding:calc(var(--s6) + 6rem) 0 var(--s6)}
+.classes .head{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3);margin-bottom:var(--s5)}
+.classes h2{grid-column:6/-1;font-size:clamp(2.6rem,6.4vw,6rem)}
+.classes .head p{grid-column:6/12;margin-top:1.5rem;font-size:1.125rem}
+.cl{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3)}
+.cl-pics{grid-column:1/6;position:sticky;top:6rem;align-self:start;aspect-ratio:4/5}
+.cl-pics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease,transform 1.2s var(--ease);transform:scale(1.04)}
+.cl-pics img.on{opacity:1;transform:none}
+.cl-list{grid-column:6/-1;list-style:none;margin:0;padding:0;border-top:1.5px solid var(--cobalt)}
+.cl-list>li{border-bottom:1.5px solid var(--cobalt);padding:2.2rem 0 2rem;display:grid;grid-template-columns:1fr auto;gap:.6rem 2rem;min-height:40vh;align-content:start}
+.cl-list h3{font-size:clamp(1.9rem,3.6vw,3.3rem);font-stretch:125%;font-weight:420;letter-spacing:-.03em;grid-column:1/-1}
+.cl-list .price{grid-column:2;grid-row:2;font-size:1.5rem;font-weight:500;font-stretch:112%;color:var(--deep);white-space:nowrap}
+.cl-list p{grid-column:1;grid-row:2;margin:0;max-width:40ch}
+.cl-list dl{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:.4rem 2.5rem;margin:.6rem 0 0;font-size:.95rem}
+.cl-list dl div{display:flex;gap:.5rem}
+.cl-list dt{opacity:.8}
+.cl-list dd{margin:0;font-weight:600}
+.cl-list .inline{display:none}
+.cl-foot{grid-column:6/-1;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;margin-top:var(--s4)}
+.cl-foot p{margin:0;max-width:40ch}
+@media (max-width:860px){
+  .classes{padding-top:var(--s6)}
+  .classes h2,.classes .head p{grid-column:1/-1}
+  .cl-pics{display:none}
+  .cl-list,.cl-foot{grid-column:1/-1}
+  .cl-list>li{min-height:0;grid-template-columns:1fr}
+  .cl-list .price,.cl-list p{grid-column:1;grid-row:auto}
+  .cl-list .inline{display:block;margin:.4rem calc(var(--gut)*-1) .8rem;grid-row:2}
+  .cl-list .inline img{width:100%;aspect-ratio:5/4;object-fit:cover}
+}
+
+/* PROCESS: a real sequence */
+.process{padding:var(--s6) 0}
+.process .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3)}
+.process h2{grid-column:1/8;font-size:clamp(2.2rem,4.8vw,4.4rem)}
+.process .note{grid-column:8/-1;align-self:end;margin:0;font-size:1.125rem}
+.steps{grid-column:1/-1;list-style:none;margin:var(--s5) 0 0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;left:0;right:0;top:1.05rem;height:1.5px;background:var(--cobalt)}
+.steps li{counter-increment:s;position:relative;padding:3.2rem 1.2rem 0 0}
+.steps li::before{content:counter(s);position:absolute;top:0;left:0;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--slip);border:1.5px solid var(--cobalt);display:grid;place-items:center;font-weight:600;font-size:.95rem}
+.steps li:last-child::before{background:var(--iron);border-color:var(--iron);color:var(--slip)}
+.steps h3{font-size:1.35rem;font-stretch:118%;letter-spacing:-.01em;margin-bottom:.5rem}
+.steps p{font-size:.95rem;line-height:1.5;margin:0}
+.steps .when{display:block;font-size:.8125rem;margin-top:.6rem;font-weight:600}
+@media (max-width:960px){
+  .process h2,.process .note{grid-column:1/-1}
+  .steps{grid-template-columns:1fr;gap:0}
+  .steps::before{left:1.05rem;right:auto;top:0;bottom:0;width:1.5px;height:auto}
+  .steps li{padding:0 0 2rem 3.6rem}
+}
+
+/* COMMISSIONS: full-bleed cobalt */
+.comm{background:var(--cobalt);color:var(--slip);margin-top:var(--s6);padding-bottom:var(--s6)}
+.comm .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3);align-items:start}
+.comm figure{grid-column:1/8;margin:calc(var(--s6)*-1) 0 0 calc(var(--gut)*-1)}
+.comm figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.comm figcaption{color:var(--slip);padding-left:var(--gut)}
+.comm .txt{grid-column:8/-1;padding-top:var(--s5)}
+.comm h2{color:var(--slip);font-size:clamp(2.2rem,4.4vw,4rem);font-stretch:125%;font-weight:400;letter-spacing:-.035em}
+.comm p{margin-top:1.5rem;font-size:1.0625rem}
+.comm ul{margin:1.25rem 0 2rem;padding:0;list-style:none}
+.comm li{padding:.7rem 0;border-top:1px solid rgba(238,240,236,.35)}
+.comm li:last-child{border-bottom:1px solid rgba(238,240,236,.35)}
+.comm :focus-visible{outline-color:var(--slip)}
+@media (max-width:860px){
+  .comm figure{grid-column:1/-1;margin:-3rem calc(var(--gut)*-1) 0}
+  .comm .txt{grid-column:1/-1;padding-top:var(--s3)}
+}
+
+/* GALLERY: pinned horizontal strip */
+.kiln{position:relative;padding:var(--s6) 0 0}
+.kiln .head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap}
+.kiln h2{font-size:clamp(2.6rem,7vw,6.6rem);font-stretch:125%;font-weight:400;letter-spacing:-.045em}
+.kiln .head p{margin:0;max-width:34ch}
+.kiln .head .pn{display:flex;gap:.6rem;flex-basis:100%;justify-content:flex-end}
+@media (min-width:861px){.kiln .head .pn{flex-basis:auto}}
+.pin{height:var(--pinH,auto)}
+.pin-in{position:sticky;top:0;height:100vh;display:flex;align-items:center;overflow:hidden}
+.track{display:flex;gap:clamp(1.5rem,3vw,3rem);padding-inline:var(--gut);will-change:transform}
+.track figure{margin:0;flex:0 0 auto;width:clamp(16rem,30vw,27rem)}
+.track figure:nth-child(even){margin-top:9vh}
+.track img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.track figcaption{font-size:.95rem;margin-top:.8rem;opacity:1}
+.track figcaption b{display:block;font-weight:600;font-stretch:112%;color:var(--deep)}
+@media (max-width:860px),(prefers-reduced-motion:reduce){
+  .pin{height:auto!important}
+  .pin-in{position:static;height:auto;display:block;overflow-x:auto;scroll-snap-type:x mandatory;padding:var(--s4) 0 var(--s3);-webkit-overflow-scrolling:touch}
+  .track{transform:none!important}
+  .track figure{scroll-snap-align:start;width:min(78vw,22rem)}
+  .track figure:nth-child(even){margin-top:0}
+}
+
+/* QUOTE */
+.quote{padding:var(--s7) 0 var(--s6)}
+.quote blockquote{margin:0;display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3)}
+.quote blockquote p{grid-column:2/12;font-size:clamp(2rem,5.4vw,5.2rem);line-height:1.02;letter-spacing:-.035em;font-stretch:118%;font-weight:380;color:var(--deep);max-width:none;margin:0;text-indent:-.42em}
+.quote footer{grid-column:2/12;margin-top:2rem;font-size:1rem}
+@media (max-width:860px){.quote blockquote p,.quote footer{grid-column:1/-1;text-indent:0}}
+
+/* FAQ */
+.faq{padding:0 0 var(--s6)}
+.faq .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3)}
+.faq h2{grid-column:1/5;font-size:clamp(2rem,3.6vw,3.2rem);position:sticky;top:6rem;align-self:start}
+.faq .qs{grid-column:5/-1;border-top:1.5px solid var(--cobalt)}
+.faq details{border-bottom:1.5px solid var(--cobalt)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1.5rem;align-items:center;padding:1.35rem 0;font-size:clamp(1.15rem,1.6vw,1.4rem);font-weight:500;font-stretch:108%;color:var(--deep)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary .pm{flex:0 0 auto;width:1.1rem;height:1.1rem;position:relative}
+.faq summary .pm::before,.faq summary .pm::after{content:"";position:absolute;left:0;right:0;top:50%;height:1.5px;background:currentColor;transition:transform .35s var(--ease)}
+.faq summary .pm::after{transform:rotate(90deg)}
+.faq details[open] .pm::after{transform:rotate(0)}
+.faq details p{margin:0 0 1.5rem;max-width:58ch}
+@media (max-width:860px){.faq h2,.faq .qs{grid-column:1/-1;position:static}}
+
+/* VISIT + ENQUIRY */
+.visit{background:var(--bisque);padding:var(--s6) 0}
+.visit .wrap{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s4) var(--s3)}
+.visit .where{grid-column:1/6}
+.visit h2{font-size:clamp(2.4rem,5vw,4.6rem);font-stretch:125%;font-weight:400;letter-spacing:-.04em;margin-bottom:2rem}
+.visit h3{font-size:1.15rem;font-stretch:110%;margin:2rem 0 .6rem}
+.hours{border-collapse:collapse;width:100%;max-width:26rem;font-size:1rem}
+.hours th,.hours td{text-align:left;padding:.45rem 0;border-bottom:1px solid rgba(29,47,122,.25);font-weight:400}
+.hours th{font-weight:600;padding-right:1.5rem}
+.visit address{font-style:normal;line-height:1.6}
+.contactline{display:flex;flex-direction:column;gap:.35rem;margin-top:1.2rem}
+.contactline a{font-weight:600;font-size:1.1rem}
+.helper{grid-column:7/-1}
+.helper h2{font-size:clamp(1.9rem,3.2vw,2.9rem);font-stretch:118%;letter-spacing:-.03em;margin-bottom:.8rem}
+.helper>p{margin-bottom:1.8rem}
+fieldset{border:0;margin:0 0 1.5rem;padding:0}
+legend{font-weight:600;margin-bottom:.8rem;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:.6rem}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chips span{display:inline-flex;align-items:center;min-height:2.75rem;padding:.6rem 1.1rem;border-radius:999px;box-shadow:inset 0 0 0 1.5px var(--cobalt);font-weight:500;transition:background .25s,color .25s}
+.chips input:checked+span{background:var(--cobalt);color:var(--slip)}
+.chips input:focus-visible+span{outline:3px solid var(--iron);outline-offset:3px}
+.field{margin-bottom:1.25rem}
+.field label{display:block;font-weight:600;margin-bottom:.4rem}
+.field input,.field textarea{width:100%;font:inherit;color:var(--deep);background:var(--slip);border:0;border-bottom:2px solid var(--cobalt);border-radius:0;padding:.8rem .9rem;min-height:3rem}
+.field textarea{min-height:8rem;resize:vertical}
+.field input:focus-visible,.field textarea:focus-visible{outline:3px solid var(--iron);outline-offset:0}
+.field .err,.consent .err{display:block;color:#7A2E10;font-size:.9rem;font-weight:600;margin-top:.35rem}
+.field .err:empty,.consent .err:empty{display:none}
+.consent{display:grid;grid-template-columns:auto 1fr;gap:.75rem;align-items:start;margin:1.5rem 0}
+.consent input{width:1.5rem;height:1.5rem;margin:.15rem 0 0;accent-color:var(--cobalt)}
+.consent .err{grid-column:1/-1}
+.small{font-size:.875rem;line-height:1.5}
+.sent{margin-top:1rem;font-weight:600}
+.sent:empty{display:none}
+.ready{background:var(--slip);padding:clamp(1.25rem,3vw,2rem);border-left:4px solid var(--cobalt)}
+.ready h3{font-size:1.5rem;font-stretch:115%;margin-bottom:.8rem}
+.ready textarea{width:100%;font:inherit;font-size:.95rem;color:var(--deep);background:#fff;border:1px solid rgba(29,47,122,.3);padding:.9rem;min-height:9rem;resize:vertical}
+.ready .acts{display:flex;flex-wrap:wrap;gap:.75rem;margin:1.25rem 0 0}
+.linkbtn{background:none;border:0;padding:.6rem 0;font:inherit;color:var(--cobalt);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;min-height:2.75rem}
+@media (max-width:960px){.visit .where,.helper{grid-column:1/-1}}
+
+/* FOOTER */
+.foot{background:var(--deep);color:var(--slip);padding:var(--s5) 0 2rem;overflow:hidden}
+.foot a{color:var(--slip)}
+.foot .cols{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s3);font-size:.95rem}
+.foot .cols>div:nth-child(1){grid-column:1/5}
+.foot .cols>div:nth-child(2){grid-column:5/9}
+.foot .cols>div:nth-child(3){grid-column:9/-1}
+.foot h2{color:var(--slip);font-size:1rem;font-stretch:112%;font-weight:600;margin-bottom:.8rem;line-height:1.3;letter-spacing:0}
+.foot ul{list-style:none;margin:0;padding:0;line-height:2}
+.foot p{max-width:40ch}
+.word{display:block;font-size:min(27.2vw,26.5rem);line-height:.76;font-stretch:125%;font-weight:500;letter-spacing:-.065em;color:var(--celadon);margin:var(--s5) 0 calc(var(--s4) + .12em) -.06em;white-space:nowrap;user-select:none}
+.legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;font-size:.8125rem;border-top:1px solid rgba(238,240,236,.25);padding-top:1.5rem}
+.legal p{margin:0;max-width:none}
+.foot :focus-visible{outline-color:var(--slip)}
+@media (max-width:860px){.foot .cols>div{grid-column:1/-1!important}}
+
+/* reveal: images only, once */
+@media (prefers-reduced-motion:no-preference){
+  .js .rv img{clip-path:inset(12% 0 0 0);transform:translateY(2.5rem);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease)}
+  .js .rv.in img{clip-path:inset(0);transform:none}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="demo" role="note">
+  <span>Example website by Rehmath Bhullar (Build a Website). Marlpit Ceramics is a fictional business.</span>
+  <a href="mailto:rehmathbhullar@gmail.com?subject=Website%20like%20Marlpit">Make one for my business</a>
+</div>
+
+<header class="mast">
+  <a class="mark" href="#top" aria-label="Marlpit Ceramics, back to top">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1D2F7A"/><path d="M10 15h20c0 7-3.5 13-10 13S10 22 10 15Z" fill="#EEF0EC"/><path d="M15 31h10" stroke="#EEF0EC" stroke-width="2" stroke-linecap="round"/></svg>
+    Marlpit
+  </a>
+</header>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Marlpit Ceramics, back to top">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#1D2F7A"/><path d="M10 15h20c0 7-3.5 13-10 13S10 22 10 15Z" fill="#EEF0EC"/><path d="M15 31h10" stroke="#EEF0EC" stroke-width="2" stroke-linecap="round"/></svg>
+      Marlpit
+    </a>
+    <ul id="navlist">
+      <li><a href="#classes">Classes</a></li>
+      <li><a href="#process">How it works</a></li>
+      <li><a href="#commissions">Commissions</a></li>
+      <li><a href="#kiln">Recent work</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn small" href="#visit">Book a class</a>
+    <button class="navtoggle" type="button" aria-expanded="false" aria-controls="navlist">Menu</button>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+<section class="hero" id="top" aria-labelledby="h1">
+  <div class="stage" aria-hidden="true">
+    <picture>
+      <source media="(max-width: 767px)" srcset="img/hero-480.webp 480w, img/hero-720.webp 720w" sizes="100vw">
+      <img src="img/hero-960.webp" srcset="img/hero-960.webp 960w, img/hero-1200.webp 1200w" sizes="54vw" width="1200" height="1500" alt="" fetchpriority="high">
+    </picture>
+  </div>
+  <div class="wrap">
+    <h1 id="h1" class="display"><span>Made</span><span>by hand.</span></h1>
+    <p class="lede">Wheel-throwing classes, studio space and tableware, from a working pottery in Frome.</p>
+    <p class="cta"><a class="btn" href="#classes">Book a class</a></p>
+  </div>
+  <button class="filmctl" type="button" id="filmctl" aria-pressed="false"><svg viewBox="0 0 10 10" aria-hidden="true"><rect x="1" y="1" width="3" height="8" fill="currentColor"/><rect x="6" y="1" width="3" height="8" fill="currentColor"/></svg><span>Pause film</span></button>
+</section>
+
+<section class="intro" aria-label="About the studio">
+  <div class="wrap">
+    <div class="say">
+      <p>Six wheels, two kilns and a long table for glazing.</p>
+      <p>Marlpit is a working pottery. We throw tableware for a few kitchens nearby, and we teach anyone who wants to learn, whether you have never touched clay or you are ready for a wheel of your own. Everything is fired here, in small batches, so every piece comes out a little different.</p>
+    </div>
+    <figure class="rv">
+      <img src="img/bowls-760.webp" srcset="img/bowls-760.webp 760w, img/bowls-1400.webp 1400w" sizes="(max-width: 860px) 100vw, 45vw" width="1600" height="1100" loading="lazy" decoding="async" alt="Three stacked bowls in a speckled oatmeal glaze beside a small celadon cup on a pale wooden board.">
+      <figcaption>Oatmeal bowls and a celadon cup. Illustration rendered by Build a Website.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="classes" id="classes" aria-labelledby="classes-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="classes-h">Classes</h2>
+      <p>Every class includes clay, glazing and two firings. Aprons and tools are ready at the wheel; you bring clothes you don't mind getting muddy.</p>
+    </div>
+    <div class="cl">
+      <div class="cl-pics" aria-hidden="true">
+        <img class="on" data-k="taster" src="img/taster-800.webp" width="1200" height="1500" loading="lazy" decoding="async" alt="">
+        <img data-k="course" src="img/course-800.webp" width="1200" height="1500" loading="lazy" decoding="async" alt="">
+        <img data-k="wheel" src="img/wheel-800.webp" width="1200" height="1500" loading="lazy" decoding="async" alt="">
+        <img data-k="member" src="img/member-800.webp" width="1200" height="1500" loading="lazy" decoding="async" alt="">
+      </div>
+      <ol class="cl-list" role="list">
+        <li data-k="taster">
+          <h3>Taster evening</h3>
+          <div class="inline"><img src="img/taster-480.webp" width="480" height="600" loading="lazy" decoding="async" alt="A small cup in a peach shino glaze next to an unglazed bisque pot."></div>
+          <p>Two and a half hours on the wheel with a tutor beside you. Throw as many pieces as you like; we trim, glaze and fire your favourite two.</p>
+          <span class="price">£55</span>
+          <dl><div><dt>When</dt><dd>Thursday and Friday, 6.30pm</dd></div><div><dt>Group</dt><dd>Up to 6</dd></div></dl>
+        </li>
+        <li data-k="course">
+          <h3>Six-week course</h3>
+          <div class="inline"><img src="img/course-480.webp" width="480" height="600" loading="lazy" decoding="async" alt="Three thrown cylinders, two unglazed and one glazed celadon green."></div>
+          <p>One evening a week: centring, cylinders, bowls, trimming and glazing. By week six you will have a small set of your own pots to take home.</p>
+          <span class="price">£280</span>
+          <dl><div><dt>When</dt><dd>Tuesdays, 7pm, next start 13 January</dd></div><div><dt>Group</dt><dd>Up to 6</dd></div></dl>
+        </li>
+        <li data-k="wheel">
+          <h3>Private wheel</h3>
+          <div class="inline"><img src="img/wheel-480.webp" width="480" height="600" loading="lazy" decoding="async" alt="A freshly thrown pot in wet brown clay on a metal wheel head."></div>
+          <p>One-to-one, or for two people, at a time that suits you. Good for a gift, a birthday, or practice before a course.</p>
+          <span class="price">£70 an hour</span>
+          <dl><div><dt>When</dt><dd>Weekdays, by arrangement</dd></div><div><dt>Group</dt><dd>1 or 2</dd></div></dl>
+        </li>
+        <li data-k="member">
+          <h3>Studio membership</h3>
+          <div class="inline"><img src="img/member-480.webp" width="480" height="600" loading="lazy" decoding="async" alt="A kiln shelf holding small glazed pots in tenmoku, celadon, cobalt, white and oatmeal."></div>
+          <p>For people who can already throw: open wheel time, a shelf of your own, our studio glazes and a place in every firing.</p>
+          <span class="price">£95 a month</span>
+          <dl><div><dt>When</dt><dd>Open studio, Wednesday to Sunday</dd></div><div><dt>Places</dt><dd>12 members</dd></div></dl>
+        </li>
+      </ol>
+      <div class="cl-foot">
+        <a class="btn" href="#visit" data-want="Learn to throw">Book a class</a>
+        <p class="small">Gift vouchers are available for every class. Prices are per person and include all materials.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process" aria-labelledby="process-h">
+  <div class="wrap">
+    <h2 id="process-h">From clay to cup</h2>
+    <p class="note">Your pots are ready to collect about three weeks after your class. We email you when they come out of the kiln.</p>
+    <ol class="steps">
+      <li><h3>Wedge</h3><p>Knead the clay to push out air and line up the particles.</p><span class="when">In class</span></li>
+      <li><h3>Throw</h3><p>Centre the clay on the wheel, open it and pull up the walls.</p><span class="when">In class</span></li>
+      <li><h3>Trim</h3><p>When the pot is leather-hard, we turn it over and carve the foot.</p><span class="when">2 days later</span></li>
+      <li><h3>Bisque fire</h3><p>A first firing to 1000°C hardens the clay so it can take glaze.</p><span class="when">Week 1</span></li>
+      <li><h3>Glaze</h3><p>Choose from our six studio glazes, dipped or poured.</p><span class="when">Week 2</span></li>
+      <li><h3>Glaze fire</h3><p>A final firing to 1260°C melts the glaze into glass. Food safe and dishwasher safe.</p><span class="when">Week 3</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="comm" id="commissions" aria-labelledby="comm-h">
+  <div class="wrap">
+    <figure class="rv">
+      <img src="img/tableware-760.webp" srcset="img/tableware-760.webp 760w, img/tableware-1400.webp 1400w" sizes="(max-width: 860px) 100vw, 58vw" width="1600" height="1200" loading="lazy" decoding="async" alt="A stack of celadon plates with a white side plate, celadon and oatmeal bowls and a cobalt cup on a linen cloth.">
+      <figcaption>A sample place setting in celadon, white and cobalt. Illustration rendered by Build a Website.</figcaption>
+    </figure>
+    <div class="txt">
+      <h2 id="comm-h">Tableware for your menu</h2>
+      <p>We make small batches of plates, bowls and cups for restaurants and cafés, sized to your dishes and glazed to suit the room.</p>
+      <ul>
+        <li>Samples thrown and fired before you order</li>
+        <li>Batches from 24 pieces</li>
+        <li>Replacements made to match when pieces break</li>
+      </ul>
+      <a class="btn light" href="#visit" data-want="Commission tableware">Ask about a commission</a>
+    </div>
+  </div>
+</section>
+
+<section class="kiln" id="kiln" aria-labelledby="kiln-h">
+  <div class="wrap head">
+    <h2 id="kiln-h">Out of the kiln</h2>
+    <p>Pieces from recent firings. Each glaze here is one you can use in class.</p>
+    <p class="pn"><button type="button" class="btn ghost small" id="prev" aria-controls="track">Previous</button> <button type="button" class="btn ghost small" id="next" aria-controls="track">Next</button></p>
+  </div>
+  <div class="pin" id="pin">
+    <div class="pin-in" tabindex="0" role="region" aria-label="Recent work, scroll sideways">
+      <div class="track" id="track">
+        <figure><img src="img/g-moonjar-720.webp" width="720" height="900" loading="lazy" decoding="async" alt="A round white moon jar in a satin glaze."><figcaption><b>Moon jar</b>Satin white</figcaption></figure>
+        <figure><img src="img/g-teabowl-720.webp" width="720" height="900" loading="lazy" decoding="async" alt="A wide tea bowl in glossy tenmoku, dark brown breaking to rust."><figcaption><b>Tea bowl</b>Tenmoku</figcaption></figure>
+        <figure><img src="img/g-bottle-720.webp" width="720" height="900" loading="lazy" decoding="async" alt="A slender bottle vase in pale celadon green."><figcaption><b>Bottle vase</b>Celadon</figcaption></figure>
+        <figure><img src="img/g-jug-720.webp" width="720" height="900" loading="lazy" decoding="async" alt="A tall flared vase in speckled oatmeal glaze."><figcaption><b>Flared vase</b>Speckled oatmeal</figcaption></figure>
+        <figure><img src="img/g-cylinder-720.webp" width="720" height="900" loading="lazy" decoding="async" alt="A straight-sided cylinder in a peach shino glaze."><figcaption><b>Cylinder</b>Peach shino</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="quote" aria-label="From the studio">
+  <blockquote>
+    <p>“Most people’s first pot leans. Keep it. It’s the one you’ll still be using in ten years.”</p>
+    <footer>Ruth, who teaches the Thursday taster evenings</footer>
+  </blockquote>
+</section>
+
+<section class="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <h2 id="faq-h">Before you come</h2>
+    <div class="qs">
+      <details><summary>Do I need any experience?<span class="pm" aria-hidden="true"></span></summary><p>No. The taster evening and the six-week course are made for complete beginners. Membership is for people who can already centre and throw.</p></details>
+      <details><summary>What should I wear?<span class="pm" aria-hidden="true"></span></summary><p>Clothes you don't mind getting clay on, and short nails if you can. We have aprons, towels and somewhere to leave your coat.</p></details>
+      <details><summary>When can I collect my pots?<span class="pm" aria-hidden="true"></span></summary><p>About three weeks after your class, once they have been trimmed, glazed and fired twice. We email you when they are ready, and we keep them for two months.</p></details>
+      <details><summary>Can I buy a class as a gift?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Vouchers cover any class, last twelve months and can be sent by email or posted as a card.</p></details>
+      <details><summary>Is the studio step-free?<span class="pm" aria-hidden="true"></span></summary><p>Yes. The studio is on the ground floor with a level entrance and an accessible toilet. Tell us if you need a seated or lower wheel and we will set one up.</p></details>
+      <details><summary>What if I need to cancel?<span class="pm" aria-hidden="true"></span></summary><p>Move or cancel up to 7 days before your class for a full refund. After that we can usually move you to another date. Full details are in our <a href="terms.html#cancellations">terms</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" aria-labelledby="visit-h">
+  <div class="wrap">
+    <div class="where">
+      <h2 id="visit-h">Visit</h2>
+      <address>Marlpit Ceramics<br>The Old Dye House, Cobalt Yard<br>Frome, Somerset</address>
+      <p class="contactline">
+        <a href="tel:+441632960418">01632 960418</a>
+        <a href="mailto:hello@marlpit.example">hello@marlpit.example</a>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Frome%2C%20Somerset" rel="noopener">Get directions in Google Maps</a>
+      </p>
+      <h3>Shop and studio</h3>
+      <table class="hours">
+        <caption class="sr">Opening hours</caption>
+        <tbody>
+          <tr><th scope="row">Monday and Tuesday</th><td>Closed (classes only)</td></tr>
+          <tr><th scope="row">Wednesday to Friday</th><td>10am to 5pm</td></tr>
+          <tr><th scope="row">Saturday</th><td>10am to 4pm</td></tr>
+          <tr><th scope="row">Sunday</th><td>Members only</td></tr>
+        </tbody>
+      </table>
+      <p class="small" style="margin-top:1rem">Closed 24 December to 2 January.</p>
+    </div>
+
+    <div class="helper">
+      <h2>Tell us what you'd like to make</h2>
+      <p>Pick one, add a few words, and we will reply within two working days.</p>
+      <form id="ask" novalidate>
+        <fieldset>
+          <legend>I'd like to</legend>
+          <div class="chips">
+            <label><input type="radio" name="want" id="w0" value="Learn to throw" checked><span>Learn to throw</span></label>
+            <label><input type="radio" name="want" id="w1" value="Buy a gift voucher"><span>Buy a gift voucher</span></label>
+            <label><input type="radio" name="want" id="w2" value="Commission tableware"><span>Commission tableware</span></label>
+            <label><input type="radio" name="want" id="w3" value="Join the studio"><span>Join the studio</span></label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name" aria-live="polite"></span></div>
+        <div class="field"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><span class="err" id="e-email" aria-live="polite"></span></div>
+        <div class="field"><label for="f-msg">Anything we should know? <span style="font-weight:400">(optional)</span></label><textarea id="f-msg" name="msg" rows="4"></textarea></div>
+        <div class="consent"><input type="checkbox" id="f-ok" aria-describedby="e-ok"><label for="f-ok">I agree that Marlpit Ceramics can use these details to reply to me, as set out in the <a href="privacy.html">privacy policy</a>.</label><span class="err" id="e-ok" aria-live="polite"></span></div>
+        <button class="btn" type="submit">Write my email</button>
+        <p class="small" style="margin-top:.9rem">We write the email for you to send from your own account. Nothing is stored on this website.</p>
+      </form>
+      <div class="ready" id="ready" hidden tabindex="-1">
+        <h3>Your email is ready to send</h3>
+        <p>Send it to <strong>hello@marlpit.example</strong>. Open it in your email app, or copy it and paste it into a new email.</p>
+        <label class="sr" for="f-out">Your email</label>
+        <textarea id="f-out" readonly rows="7"></textarea>
+        <p class="acts"><a class="btn" id="mailgo" href="mailto:hello@marlpit.example">Open in my email app</a> <button class="btn ghost" type="button" id="copy">Copy message</button></p>
+        <p class="sent" id="sent" role="status" aria-live="polite"></p>
+        <button class="linkbtn" type="button" id="again">Change my answers</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h2>Marlpit Ceramics</h2>
+        <p>Pottery classes, studio membership and handmade tableware in Frome, Somerset.</p>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:+441632960418">01632 960418</a></li>
+          <li><a href="mailto:hello@marlpit.example">hello@marlpit.example</a></li>
+          <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Frome%2C%20Somerset" rel="noopener">The Old Dye House, Cobalt Yard, Frome</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Policies</h2>
+        <ul>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="cookies.html">Cookie policy</a></li>
+          <li><a href="terms.html">Terms, refunds and cancellations</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+        </ul>
+      </div>
+    </div>
+    <span class="word" aria-hidden="true">Marlpit</span>
+    <div class="legal">
+      <p>Example website. Marlpit Ceramics is fictional, so it has no company number or registered office. A real client's site shows its registered company name, number and office here.</p>
+      <p>Pictures are original 3D renders made for this site. Website by Build a Website.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
