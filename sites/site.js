@@ -51,8 +51,8 @@
     if (reduce.matches || saveData || !window.matchMedia('(min-width: 768px)').matches) return;
     var v = d.createElement('video');
     v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('aria-hidden', 'true');
-    v.preload = 'auto'; v.poster = 'img/hero-960.webp';
-    v.innerHTML = '<source src="film/hero.webm" type="video/webm"><source src="film/hero.mp4" type="video/mp4">';
+    v.preload = 'auto'; v.poster = 'hero-960.webp';
+    v.innerHTML = '<source src="hero.webm" type="video/webm"><source src="hero.mp4" type="video/mp4">';
     v.addEventListener('playing', function () { v.classList.add('live'); ctl.classList.add('show'); }, { once: true });
     stage.appendChild(v);
     var p = v.play(); if (p && p.catch) p.catch(function () {});
